@@ -307,9 +307,9 @@ export default function Home() {
           </div>
         </section>
       </ScrollReveal>
-      <ScrollReveal>
+      {/* <ScrollReveal>
         <SchoolCalendar id="school-calendar" />
-      </ScrollReveal>
+      </ScrollReveal> */}
       <ScrollReveal>
         {/* Our School Life */}
         <section id="school-life" className="py-16 px-6 bg-white">
@@ -399,11 +399,12 @@ export default function Home() {
           </div>
         </section>
       </ScrollReveal>
+      {/*
       <ScrollReveal>
-        {/* News & Events */}
+      
         <section id="news-events" className="py-16 px-6 bg-[#eaf3fb]">
           <div className="max-w-6xl mx-auto">
-            {/* Section Heading */}
+           
             <div className="text-center mb-10">
               <h2 className="text-3xl md:text-4xl font-bold text-[#153d65]">
                 News & Events
@@ -414,9 +415,9 @@ export default function Home() {
               </p>
             </div>
 
-            {/* News Cards */}
+         
             <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
-              {/* Christmas & Family Day */}
+           
               <div className="bg-white rounded-2xl shadow-md overflow-hidden">
                 <div className="relative">
                   <img
@@ -442,7 +443,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Sports Day */}
               <div className="bg-white rounded-2xl shadow-md overflow-hidden">
                 <div className="relative">
                   <img
@@ -468,7 +468,7 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Science & Innovation Week */}
+           
               <div className="bg-white rounded-2xl shadow-md overflow-hidden">
                 <div className="relative">
                   <img
@@ -495,7 +495,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* View All Button */}
+         
             <div className="text-center mt-8">
               <a
                 href="/news-events"
@@ -507,6 +507,7 @@ export default function Home() {
           </div>
         </section>
       </ScrollReveal>
+    */}
       {/* Contact & Visit Us */}
       <ScrollReveal>
         <section className="py-16 px-6 bg-[#f3f7fc]">
