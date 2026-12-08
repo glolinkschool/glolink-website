@@ -30,6 +30,11 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${BASE_URL}/admissions`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${BASE_URL}/contact`,
       changeFrequency: "yearly",
       priority: 0.6,
