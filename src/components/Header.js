@@ -171,7 +171,15 @@ export default function Header() {
               </a>
             </div>
           </div>
-
+          {/* ADMISSIONS */}
+          <a
+            href="/admissions"
+            className={`rounded-lg px-3 py-2 transition duration-200 ${
+              pathname === "/admissions" ? activeClass : normalClass
+            }`}
+          >
+            Admissions
+          </a>
           {/* CONTACT */}
           <a
             href="/contact"
@@ -312,7 +320,16 @@ export default function Header() {
           >
             Academics <span className="ml-1 text-sm font-bold">▼</span>
           </a>
-
+          {/* MOBILE ADMISSIONS */}
+          <a
+            href="/admissions"
+            onClick={closeMenu}
+            className={`${mobileLinkClass} ${
+              pathname === "/admissions" ? "bg-[#eaf3fb] text-[#153d65]" : ""
+            }`}
+          >
+            Admissions
+          </a>
           {/* MOBILE CONTACT */}
           <a
             href="/contact"
